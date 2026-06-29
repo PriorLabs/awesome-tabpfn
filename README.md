@@ -10,7 +10,7 @@
 <br/>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-214-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-215-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/priorlabs/awesome-tabpfn?label=Last%20Update&style=flat-square)
 
 </div>
@@ -21,7 +21,7 @@ A curated list of applications of the tabular foundation model [TabPFN](https://
 
 ## Contents
 
-- [Healthcare and Life Sciences](#healthcare-and-life-sciences) — 103 use cases
+- [Healthcare and Life Sciences](#healthcare-and-life-sciences) — 104 use cases
 - [Financial Services, Banking, and Insurance](#financial-services-banking-and-insurance) — 9 use cases
 - [Energy and Utilities](#energy-and-utilities) — 27 use cases
 - [Industrial and Manufacturing](#industrial-and-manufacturing) — 41 use cases
@@ -134,6 +134,7 @@ A curated list of applications of the tabular foundation model [TabPFN](https://
 | 101 | TabPFN was used to predict negative self-rated oral health in adults, identifying risk factors for targeted public-health interventions | [Paper](https://www.sciencedirect.com/science/article/pii/S0300571225006104) |
 | 102 | TabPFN was extended to very high-dimensional feature spaces to enable robust analysis of biomedical data, improving stability and interpretability in clinical applications | [Paper](https://arxiv.org/abs/2510.06162) |
 | 103 | TabPFN predicted gastrointestinal bleeding risk in pediatric Henoch–Schönlein purpura patients, supporting early clinical intervention | [Paper](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1630807/full) |
+| 104 | TabPFN was used as a differentiable in-context learning engine in PromptDx, which learns a surrogate for its non-differentiable preprocessing to enable end-to-end prompt tuning on multimodal data, achieving superior Alzheimer's diagnosis with only 1% context samples versus 30% in standard in-context learning | [Paper](https://arxiv.org/abs/2605.08585) |
 
 ## Financial Services, Banking, and Insurance
 

@@ -10,7 +10,7 @@
 <br/>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-215-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-216-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/priorlabs/awesome-tabpfn?label=Last%20Update&style=flat-square)
 
 </div>
@@ -23,7 +23,7 @@ A curated list of applications of the tabular foundation model [TabPFN](https://
 
 - [Healthcare and Life Sciences](#healthcare-and-life-sciences) — 104 use cases
 - [Financial Services, Banking, and Insurance](#financial-services-banking-and-insurance) — 9 use cases
-- [Energy and Utilities](#energy-and-utilities) — 27 use cases
+- [Energy and Utilities](#energy-and-utilities) — 28 use cases
 - [Industrial and Manufacturing](#industrial-and-manufacturing) — 41 use cases
 - [Other Industries](#other-industries) — 34 use cases
 
@@ -181,6 +181,7 @@ A curated list of applications of the tabular foundation model [TabPFN](https://
 | 25 | TabPFN was applied to generate advanced global heat flow maps at 0.2° resolution, integrating high-resolution geophysical data to improve geothermal resource modeling | [Paper](https://www.researchgate.net/publication/396728153_The_First_02_Resolution_Global_Continental_Heat_Flow_Map_Advancing_Fine-Scale_Geothermal_Modeling) |
 | 26 | TabPFN contributed to FuelCast, standardizing benchmarks for ship fuel consumption prediction and improving efficiency in maritime operations | [Paper](https://arxiv.org/abs/2510.08217) |
 | 27 | TabPFN was used as the main supervised classifier to automatically identify thunderstorm ground enhancements from particle detector and environmental measurements | [Paper](https://arxiv.org/abs/2510.25125) |
+| 28 | On 60 September observations from two Algerian regions, TabPFN v1 had lower log loss than CatBoost and XGBoost for same-day fire classification. CatBoost had the highest ROC AUC. | [Code and results](https://gist.github.com/Eric-Kambire/23d18b610b0511f35379395ee69c1c5c) |
 
 ## Industrial and Manufacturing
 

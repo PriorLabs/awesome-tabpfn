@@ -181,7 +181,7 @@ A curated list of applications of the tabular foundation model [TabPFN](https://
 | 25 | TabPFN was applied to generate advanced global heat flow maps at 0.2° resolution, integrating high-resolution geophysical data to improve geothermal resource modeling | [Paper](https://www.researchgate.net/publication/396728153_The_First_02_Resolution_Global_Continental_Heat_Flow_Map_Advancing_Fine-Scale_Geothermal_Modeling) |
 | 26 | TabPFN contributed to FuelCast, standardizing benchmarks for ship fuel consumption prediction and improving efficiency in maritime operations | [Paper](https://arxiv.org/abs/2510.08217) |
 | 27 | TabPFN was used as the main supervised classifier to automatically identify thunderstorm ground enhancements from particle detector and environmental measurements | [Paper](https://arxiv.org/abs/2510.25125) |
-| 28 | On 60 September observations from two Algerian regions, TabPFN v1 had lower log loss than CatBoost and XGBoost for same-day fire classification. CatBoost had the highest ROC AUC. | [Code and results](https://gist.github.com/Eric-Kambire/23d18b610b0511f35379395ee69c1c5c) |
+| 28 | For same-day fire classification in Algeria, TabPFN 3.5 had the lowest log loss among five models on September data and in both cross-region tests. CatBoost led across July to September pooled. | [Code and results](https://gist.github.com/Eric-Kambire/23d18b610b0511f35379395ee69c1c5c) |
 
 ## Industrial and Manufacturing
 

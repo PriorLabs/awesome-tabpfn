@@ -10,7 +10,7 @@
 <br/>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-215-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-216-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/priorlabs/awesome-tabpfn?label=Last%20Update&style=flat-square)
 
 </div>
@@ -25,7 +25,7 @@ A curated list of applications of the tabular foundation model [TabPFN](https://
 - [Financial Services, Banking, and Insurance](#financial-services-banking-and-insurance) — 9 use cases
 - [Energy and Utilities](#energy-and-utilities) — 27 use cases
 - [Industrial and Manufacturing](#industrial-and-manufacturing) — 41 use cases
-- [Other Industries](#other-industries) — 34 use cases
+- [Other Industries](#other-industries) — 35 use cases
 
 ## Healthcare and Life Sciences
 
@@ -266,6 +266,7 @@ A curated list of applications of the tabular foundation model [TabPFN](https://
 | 32 | TabPFN supported continual learning for tabular data streams in resource-constrained environments | [Paper](https://arxiv.org/html/2510.04660v1) |
 | 33 | TabPFN contributed to assessing robustness of language models for data fitting under irrelevant variations | [Paper](https://arxiv.org/pdf/2508.19563) |
 | 34 | TabPFN was used in forensic science to advance biogeographical ancestry predictions | [Paper](https://www.sciencedirect.com/science/article/pii/S1872497325000705) |
+| 35 | TabPFN 3.5 classified Mediterranean wildfire sequences using weather and terrain data. It had the lowest mean log loss of four models in each annual test from 2020 to 2022 with 1,000 training examples. | [Code and results](https://gist.github.com/Eric-Kambire/221216534b3a6e888c934fcccbaf5402) |
 
 ## 🤝 Contributing
 
